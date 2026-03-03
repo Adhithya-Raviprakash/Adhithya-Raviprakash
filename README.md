@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm A Data Science Enthusiast<br>I Am Also a Six Sigma Practitioner<br>I Love Anime/Manga<br>Currently Working On Ml Models ,Power Bi and Tableau
+I'm A Data Science Enthusiast<br>I Am Also a Six Sigma Practitioner<br>I Love Chess as well as Anime/Manga<br>Currently Working On Ml Models ,Power Bi and Tableau
 
 
 # 💻 Tech Stack:
